@@ -341,3 +341,10 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 }
 .top .sello,.mm .sello{border-radius:50%;box-shadow:0 0 0 1px rgba(251,246,240,.28)}
 .lema{font-size:clamp(42px,5.4vw,80px)}.hero{min-height:min(760px,100svh)}
+/* titulares: Playfair (más robusta a tamaños medios); Bodoni solo en los lemas grandes */
+:root{--s:"Playfair Display",Georgia,serif;--lema:"Bodoni Moda",Didot,Georgia,serif}
+h2{font-weight:600;letter-spacing:-.01em}
+h3{font-weight:700}
+.lema,.pie-lema{font-family:var(--lema)}
+.op blockquote,.pr-q,.tb b,.caja legend,.vc h3{font-weight:600}
+.lg-t b{font-weight:800}
