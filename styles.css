@@ -340,3 +340,4 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
  .pu-f{max-height:220px;min-height:0}
 }
 .top .sello,.mm .sello{border-radius:50%;box-shadow:0 0 0 1px rgba(251,246,240,.28)}
+.lema{font-size:clamp(42px,5.4vw,80px)}.hero{min-height:min(760px,100svh)}
