@@ -65,7 +65,7 @@ var ticket=function(){
   var n=new Date();fe.textContent=n.getDate()+"/"+(n.getMonth()+1)+"/"+n.getFullYear()+" · "+n.getHours()+":"+String(n.getMinutes()).padStart(2,"0");
   var ls=items.filter(function(it){return cant[it.dataset.k]>0;}).map(function(it){return'<li><span>'+it.dataset.n+'</span><b>'+fmt(it,cant[it.dataset.k])+'</b></li>';});
   var otro=f.querySelector("[name=otro]").value.trim();if(otro)ls.push('<li><span>'+otro.replace(/[<&>]/g,"")+'</span><b>?</b></li>');
-  var tbl=$(".tb.on");if(tbl&&tbl.dataset.tabla==="regalo")ls.unshift('<li><span>Lote para regalar, a su elección</span><b>1</b></li>');
+  var tbl=$(".tb.on");if(tbl&&tbl.dataset.tabla==="regalo")ls.unshift('<li><span>Lote para regalar, lo elegimos nosotros</span><b>1</b></li>');
   lista.innerHTML=ls.length?ls.join(""):'<li class="tk-v">Tu pedido aparecerá aquí.</li>';
   var ex=[["Preparado",f.querySelector("[name=corte]:checked").value]];
   if(f.querySelector("[name=vacio]").checked)ex.push(["Envasado","Al vacío"]);
@@ -96,7 +96,7 @@ $("[data-enviar]").addEventListener("click",function(){
   if(!dIn.value||!hSel.value){err.textContent="Elige el día y la hora a la que pasarás a recogerlo.";dIn.scrollIntoView({behavior:"smooth",block:"center"});return;}
   var nom=f.querySelector("[name=nombre]").value.trim(),tel=f.querySelector("[name=tel]").value.trim();
   if(!nom){err.textContent="Escribe tu nombre.";f.querySelector("[name=nombre]").focus();return;}
-  if(tel.replace(/\D/g,"").length<9){err.textContent="Escribe tu teléfono para que puedan confirmarte el pedido.";f.querySelector("[name=tel]").focus();return;}
+  if(tel.replace(/\D/g,"").length<9){err.textContent="Escribe tu teléfono para que podamos confirmarte el pedido.";f.querySelector("[name=tel]").focus();return;}
   var c="AS-"+String(Date.now()).slice(-5);
   var lineas=ls.map(function(it){return"• "+it.dataset.n+": "+fmt(it,cant[it.dataset.k]);});
   if(tbl&&tbl.dataset.tabla==="regalo")lineas.unshift("• Lote para regalar, a vuestra elección");
