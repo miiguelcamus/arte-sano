@@ -109,3 +109,6 @@ $("[data-enviar]").addEventListener("click",function(){
   $("[data-ok-c]").textContent=c;$("[data-ok-l]").href=url;if(dlg.showModal)dlg.showModal();
 });
 })();
+/* mapa: solo se carga si lo piden */
+(function(){var m=document.querySelector("[data-mapa]");if(!m)return;var b=m.querySelector("[data-mapa-ver]");
+  b.addEventListener("click",function(){var f=document.createElement("iframe");f.src=m.dataset.mapa;f.title="Mapa del Mercado del Conde Luna";f.referrerPolicy="no-referrer-when-downgrade";m.innerHTML="";m.appendChild(f);});})();

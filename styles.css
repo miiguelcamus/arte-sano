@@ -348,3 +348,25 @@ h3{font-weight:700}
 .lema,.pie-lema{font-family:var(--lema)}
 .op blockquote,.pr-q,.tb b,.caja legend,.vc h3{font-weight:600}
 .lg-t b{font-weight:800}
+/* ---- versión final ---- */
+/* mapa bajo demanda */
+.pu-m{position:relative;background:radial-gradient(120% 90% at 80% 0%,rgba(199,164,106,.22),transparent 60%),radial-gradient(90% 80% at 0% 100%,rgba(122,34,39,.45),transparent 65%),var(--carbon);color:var(--grasa)}
+.pu-m::before{content:"";position:absolute;inset:0;opacity:.18;background-image:linear-gradient(rgba(251,246,240,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(251,246,240,.5) 1px,transparent 1px);background-size:34px 34px;-webkit-mask:radial-gradient(70% 70% at 50% 50%,#000,transparent);mask:radial-gradient(70% 70% at 50% 50%,#000,transparent)}
+.pu-m-c{position:relative;height:100%;min-height:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:28px}
+.pu-m-c p{margin:0;font-size:16px;color:rgba(251,246,240,.85)}.pu-m-c p b{font:600 24px/1.2 var(--s);color:var(--grasa)}
+.pu-m-c a{color:var(--grasa);font-weight:600;font-size:15px}
+.pu-m-c small{max-width:34ch;font-size:12.5px;color:rgba(251,246,240,.55)}
+.pu-m iframe{position:relative}
+/* pie legal */
+.pie-leg{display:flex;gap:18px;flex-wrap:wrap}.pie-leg a{color:inherit}
+/* aviso en el ticket */
+.tk-priv{font-size:12.5px;line-height:1.45;color:var(--gris);text-align:center;margin:8px 0 0}.tk-priv a{color:inherit}
+/* páginas legales */
+.legal{padding:46px 0 70px}
+.wrap.lg-w{max-width:none}.lg-w>*{max-width:760px}
+.lg-w h2{font-size:clamp(24px,2.4vw,30px);margin:34px 0 10px}.lg-w h2:first-child{margin-top:0}
+.lg-w p,.lg-w li{color:#3d322e}.lg-w ul{padding-left:20px}.lg-w li{margin:4px 0}
+.lg-w a{color:var(--cecina)}
+.lg-f{margin-top:40px;font-size:14px;color:var(--gris)}
+.hueco{background:#FFE28A;color:#5a3b00;padding:1px 6px;border-radius:4px;font-weight:600}
+.ph-404{min-height:60svh;display:flex;align-items:center}.ph-404 .hb{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
