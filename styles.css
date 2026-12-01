@@ -495,3 +495,11 @@ h3{font-weight:700}
  .ct-f{max-width:240px}
  .tbl-f{height:280px}
 }
+/* lema del pie en una línea, con el subrayado rosa de la portada */
+.pie-lema{max-width:none;font-size:clamp(22px,3.1vw,44px);line-height:1.15;margin:0 0 34px}
+.pie-lema em{position:relative;display:inline-block;color:var(--grasa)}
+.pie-lema svg{position:absolute;left:-2%;width:104%;bottom:-.14em;height:.32em;overflow:visible}
+.pie-lema path{fill:none;stroke:var(--rosa);stroke-width:5;stroke-linecap:round;stroke-dasharray:320;stroke-dashoffset:320}
+.pie-lema.on path{animation:subraya 1.1s .2s var(--ease) forwards}
+@media (max-width:560px){.pie-lema{font-size:clamp(14px,4.4vw,24px);white-space:nowrap;letter-spacing:-.01em}}
+@media (prefers-reduced-motion:reduce){.pie-lema path{stroke-dashoffset:0}}
